@@ -1,4 +1,4 @@
-こちらの内容の転記です。
+↓こちらの自分の記事の転記です。  
 https://qiita.com/halkkuma/items/118a76b5169e575a0480
 
 "How to Win a Data Science Competition: Learn from Top Kagglers"のまとめノートです。
