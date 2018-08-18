@@ -7,7 +7,7 @@
   * マルチクラス分類の場合…soft labelのargmaxで分類。
   * バイナリ分類の場合…soft labelを閾値で分類。
 
-* Accuracy
+### Accuracy
   * 正しく分類されたオブジェクトの割合のこと。
   * Accuracyで最高精度となる場合の定数は？
     * 最も頻度の高いクラス。
@@ -17,7 +17,7 @@
       * 猫と犬のデータが1:9の割合で存在する時、全て犬と予測した場合にAccuracyが0.9になる 。
     * soft labelを使わないため、予測における確信の度合い(confidence)が分からないこと。
 
-* Logarithmic loss (logloss)
+### Logarithmic loss (logloss)
 * ・Binary:
   * <img src="https://latex.codecogs.com/gif.latex?\hat{y}" />は、オブジェクトがクラス1に属する確率であると仮定する。
 * ・Multiclass:
@@ -28,7 +28,7 @@
   * データセットに含むクラスの割合と同じベクトル。
   * Ex.猫と犬のデータが1:9の割合で存在する時、猫と犬を1:9の割合で予測する場合。
 
-* Area Under Curve(AUC ROC)
+### Area Under Curve(AUC ROC)
   * バイナリ分類のみ使用可
   * 予測値の順序のみに依存する
   * 2種類の解釈の仕方
@@ -38,7 +38,7 @@
       * 図
   * 最高精度となる場合の定数は？
     * ランダムな予測をした場合に、約0.5になる。（ベースラインが不変）
-
+### Cohen's Kappa
 * Cohen's Kappa の動機付け
   * Accuracyが1の時に1になり、Accuracyがベースラインの時に0になるメトリクスを考える。Accuracyの正規化と言える。
   * 式
@@ -56,6 +56,6 @@
   * 間違ってほしくない予測値と実測値の組み合わせに対して、ウェイトを大きくできる。
   * 多くのケースではError weighted matrixはシンプルな方法で表現される。
   * 図
-* quqdratic weighted kappaはKaggleのいくつかのコンペで使われた。
+* quqdratic weighted kappa
+  * Kaggleのいくつかのコンペで使われた。
   * Inter-rater agreement coefficientと表記されたりする。
-  * 
