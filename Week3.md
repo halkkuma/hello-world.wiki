@@ -50,12 +50,12 @@
     * 実測値と予測値の一致が偶然生じる確率を考慮し、それを除外して、さらに厳しく判断結果の信頼性を問うというものである。
     * http://www.ipc.hokusei.ac.jp/~z00105/wiki_res/wiki.cgi?%A5%B3%A1%BC%A5%A8%A5%F3%A4%CE%A5%AB%A5%C3%A5%D1%A1%CA%B7%B8%BF%F4%A1%CB
   * 別の式
-* weighted Cohen's Kappa
+* Weighted Cohen's Kappa
   * 式
-  * Error weighted matrixを用意し、confusion matrixと要素同士で加重和を取る。
+  * Error weighted matrixを用意し、Confusion matrixと要素同士で加重和を取る。
   * 間違ってほしくない予測値と実測値の組み合わせに対して、ウェイトを大きくできる。
-  * 多くのケースではError weighted matrixはシンプルな方法で表現される。
+  * 多くのケースではError weighted matrixは下記のシンプルな方法で表現される。
   * 図
-* quqdratic weighted kappa
+* Quqdratic weighted kappa
   * Kaggleのいくつかのコンペで使われた。
   * Inter-rater agreement coefficientと表記されたりする。
