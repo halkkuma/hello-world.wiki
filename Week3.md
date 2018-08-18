@@ -59,3 +59,32 @@
 * Quqdratic weighted kappa
   * Kaggleのいくつかのコンペで使われた。
   * Inter-rater agreement coefficientと表記されたりする。
+
+## Classification metrics optimization I
+### LogLoss
+* LogLossを使える手法
+* Tree-based
+  * XGBoost, LightGBM
+* Linear models
+  * Logistic Regression
+  * SGDClassifier
+  * Vowpal Wabbit
+* Neural nets
+  * PyTorch, Keras, TF, etc...
+* RFは精度良くないが、向上させる方法はあるらしい？
+* 予測値のキャリブレーション
+  * 予測値をキャリブレーションすることでLogLOSSが減少する
+* Platt scaling
+  * 予測値にロジスティック回帰を適用する。
+* Isotanic regression
+  * 予測値にIsotanic回帰を適用する。
+* Stacking
+
+### Accuracy
+
+## Classification metrics optimization II
+
+### AUC
+
+
+### Cohen's Kappa
