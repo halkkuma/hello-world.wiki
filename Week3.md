@@ -70,3 +70,4 @@
 * Quqdratic weighted kappa
   * Kaggleのいくつかのコンペで使われた。
   * Inter-rater agreement coefficientと表記されたりする。
+
