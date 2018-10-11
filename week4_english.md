@@ -20,6 +20,7 @@ Now, I'll give you a few tips that are going to help you to make a good ensemble
  KNN models tend to want quite nice value in many problems, which is surprising because if you look at them individually, they rarely have have good performance by compared to an exit boost that they generally tend to add quite some value in a metamodeling context.
  
  I personally like factorization machines, I find them quite useful, especially libFM that factorizes all pairwise interactions.
+ 
  And if your data permits, so if your data is not so big, I also find useful support vector machines with some sort of non-linear kernel, like RBF.
  They don't work quite well, especially in regression.
  The other way you can introduce diversity is with the transformations you make in your own input data, whereas, you can actually run exactly the same models just by having slightly different input data, is enough to generate diversity.
