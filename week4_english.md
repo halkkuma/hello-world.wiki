@@ -22,14 +22,23 @@ Now, I'll give you a few tips that are going to help you to make a good ensemble
  I personally like factorization machines, I find them quite useful, especially libFM that factorizes all pairwise interactions.
  
  And if your data permits, so if your data is not so big, I also find useful support vector machines with some sort of non-linear kernel, like RBF.
+
  They don't work quite well, especially in regression.
+
  The other way you can introduce diversity is with the transformations you make in your own input data, whereas, you can actually run exactly the same models just by having slightly different input data, is enough to generate diversity.
+
  So, what we look at for categorical features are train one hot encoding, label encoding as in replacing the categorical values with an index.
+
  I can use likelihood encoding or target encoding, or I can replace categories with frequency or counts.
+
  For numerical features, I try to take care of outliers or not.
+
  I bin the variables from X to Z, from Z to all, and so on.
+
  I use derivatives which is a way to smoothen your variables or I could use percentiles or scaling, these are different ways I use to change my numerical features in different models.
+
  And then I also explore interactions, like column one, multiple column two, or column one plus column two.
+
  I can go up to three or four levels so explore all possible interactions.
  Another way to explore interactions is with groupby statements where you say, given all categories of a categorical feature, compute the average of another variable, for example.
  In certain situations, this works quite well.
