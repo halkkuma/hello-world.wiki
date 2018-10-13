@@ -1,5 +1,6 @@
 Now, I'll give you a few tips that are going to help you to make a good ensemble, or at least it help you to start with.
  And I mentioned before when I talked about stacking, what's quite important is to introduce diversity, and one way to do this is based on the algorithms you use.
+
  So an architecture that I have found quite useful is to always make two or three gradient boosted trees.
  
  And what I'm about to do here is I haven't either tried different implementations, or I try to make one with bigger depth, one with middle depth, and one with low depth, and then I try to tune the parameters around it in order to make them have as similar performance as possible.
@@ -40,13 +41,20 @@ Now, I'll give you a few tips that are going to help you to make a good ensemble
  And then I also explore interactions, like column one, multiple column two, or column one plus column two.
 
  I can go up to three or four levels so explore all possible interactions.
+
  Another way to explore interactions is with groupby statements where you say, given all categories of a categorical feature, compute the average of another variable, for example.
  In certain situations, this works quite well.
+
  The other thing that I would do is, I would try and supervise techniques like k-means, or SVM, or PCA, or numerical features.
+
  Again, it tends to add value quite often.
+
  Now, on every other layer, what you the need to keep in mind is that you need to make your algorithms smaller or shallower, more constrained.
+
  What does this mean? In gradient boosting trees, means you need to put very small depth, like two or three.
+
  Linear models, you need to put high regularization.
+
  Extra Trees, just don't make them too big, they tend to work quite well.
  Shallow neural networks, again, I normally put one layer maximum two layers here, with not that many hidden neurons.
  We can try KNN with BrayCurtis distance or sometimes it's actually better to brute force the best linear weights we could use.
