@@ -8,6 +8,13 @@
 | ★練習問題| games.apply(lambda r: '_'.join(map(str, [r['Season']]+sorted([r['WTeamID'],r['LTeamID']]))), axis=1)| |
 | for文とif文の合わせ技 + 辞書内要素の一括指定| seeds = {**seeds, **{k.replace('2018_','2019_'):seeds[k] for k in seeds if '2018_' in k}}| |
 |辞書の一部を表示 | {display({key: seeds[key]}) for key in sorted(seeds, key=seeds.get, reverse=False)[:2]}| https://stackoverflow.com/questions/16644623/iterating-through-a-dictionary-for-x-number-of-times|
+|groupbyとas_indexの説明 | df.groupby(['city', 'food'], as_index=False).mean()| https://qiita.com/propella/items/a9a32b878c77222630ae|
 | | | |
 | | | |
 | | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+
